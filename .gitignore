@@ -1,0 +1,3 @@
+# Jeux de données volumineux (limite GitHub : 100 Mo par fichier)
+datasets/
+*.csv
